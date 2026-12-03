@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <i>"Il faut imaginer Sisyphe heureux."</i>
+  <img src="assets/quote.png" alt="Il faut imaginer Sisyphe heureux." />
 </p>
 
 <p align="center">
